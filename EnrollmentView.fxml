@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="Controllers.EnrollmentController">
+
+    <TextField fx:id="studentIdField" promptText="Student ID"/>
+    <TextField fx:id="courseIdField" promptText="Course ID"/>
+    <DatePicker fx:id="datePicker"/>
+
+    <HBox spacing="10">
+        <Button text="Add" onAction="#addEnrollment"/>
+        <Button text="Delete" onAction="#deleteEnrollment"/>
+        <Button text="Load" onAction="#loadEnrollments"/>
+    </HBox>
+
+    <TableView fx:id="table">
+        <columns>
+            <TableColumn fx:id="colId" text="ID"/>
+            <TableColumn fx:id="colStudent" text="Student ID"/>
+            <TableColumn fx:id="colCourse" text="Course ID"/>
+            <TableColumn fx:id="colDate" text="Date"/>
+        </columns>
+    </TableView>
+
+</VBox>

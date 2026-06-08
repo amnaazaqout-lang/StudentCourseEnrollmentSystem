@@ -1,0 +1,31 @@
+/* تنسيق عام للواجهة */
+.root {
+    -fx-font-family: "Arial";
+    -fx-background-color: #f9f9f9;
+}
+
+/* تنسيق الأزرار بشكل عصري */
+.button {
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-padding: 8px 15px;
+}
+
+.button:hover {
+    -fx-background-color: #45a049;
+}
+
+/* تنسيق الـ TableView */
+.table-view {
+    -fx-background-color: transparent;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #333;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+}
